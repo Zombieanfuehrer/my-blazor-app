@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "uMRvxJblCJM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\smart-haufe-plattform.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\David\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.1\\microsoft.aspnetcore.app.internal.assets.10.0.1.nupkg.sha512",
+    "C:\\Users\\David\\.nuget\\packages\\mudblazor\\8.15.0\\mudblazor.8.15.0.nupkg.sha512"
+  ],
+  "logs": []
+}
