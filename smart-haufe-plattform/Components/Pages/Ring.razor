@@ -1,0 +1,36 @@
+@page "/"
+@page "/ring"
+
+<PageTitle>Ring</PageTitle>
+
+<MudContainer MaxWidth="MaxWidth.Large" Class="mt-4">
+    <MudPaper Class="pa-4" Elevation="3">
+        <MudText Typo="Typo.h3" GutterBottom="true">Ring App</MudText>
+        <MudText Typo="Typo.body1" Class="mb-4">Willkommen in der Ring App!</MudText>
+        
+        <MudButton Variant="Variant.Filled" Color="Color.Primary">Klick mich</MudButton>
+    </MudPaper>
+
+    <MudCard Class="mt-4" Elevation="3">
+        <MudCardHeader>
+            <CardHeaderContent>
+                <MudText Typo="Typo.h6">Meine Card</MudText>
+            </CardHeaderContent>
+        </MudCardHeader>
+        <MudCardContent>
+            <MudText>Das ist eine MudBlazor Card!</MudText>
+            <MudText Class="mt-2" Typo="Typo.body2" Color="Color.Secondary">
+                Die Farben ändern sich automatisch mit dem Theme!
+            </MudText>
+        </MudCardContent>
+    </MudCard>
+
+    <MudPaper Class="pa-4 mt-4" Elevation="2">
+        <MudTextField @bind-Value="text" Label="Name" Variant="Variant.Outlined" />
+        <MudText Class="mt-2" Typo="Typo.h6">Hallo, @text!</MudText>
+    </MudPaper>
+</MudContainer>
+
+@code {
+    private string text = "";
+}

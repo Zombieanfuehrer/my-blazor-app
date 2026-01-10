@@ -1,5 +1,4 @@
 using smart_haufe_plattform.Components;
-using smart_haufe_plattform.Components;
 using MudBlazor.Services;
 
 var builder = WebApplication.CreateBuilder(args);
