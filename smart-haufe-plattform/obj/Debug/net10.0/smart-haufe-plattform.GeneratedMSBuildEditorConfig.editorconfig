@@ -14,45 +14,45 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = smart_haufe_plattform
 build_property.RootNamespace = smart_haufe_plattform
-build_property.ProjectDir = C:\Users\David\dev\sandbox\my-blazor-app\smart-haufe-plattform\
+build_property.ProjectDir = c:\Users\David\dev\sandbox\my-blazor-app\smart-haufe-plattform\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\David\dev\sandbox\my-blazor-app\smart-haufe-plattform
+build_property.MSBuildProjectDirectory = c:\Users\David\dev\sandbox\my-blazor-app\smart-haufe-plattform
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/App.razor]
+[c:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/App.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Pages/Error.razor]
+[c:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Pages/Error.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Pages/Ring.razor]
+[c:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Pages/Ring.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xSaW5nLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Routes.razor]
+[c:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Routes.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/_Imports.razor]
+[c:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/_Imports.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Layout/MainLayout.razor]
+[c:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Layout/MainLayout.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-kffh3vwvy9
 
-[C:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Layout/NavMenu.razor]
+[c:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Layout/NavMenu.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTmF2TWVudS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-nc3l8lmh9b
 
-[C:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Layout/ReconnectModal.razor]
+[c:/Users/David/dev/sandbox/my-blazor-app/smart-haufe-plattform/Components/Layout/ReconnectModal.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUmVjb25uZWN0TW9kYWwucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-0is8z6zcfr

@@ -1,36 +1,120 @@
 @page "/"
 @page "/ring"
 
-<PageTitle>Ring</PageTitle>
+@using MudBlazor
 
-<MudContainer MaxWidth="MaxWidth.Large" Class="mt-4">
-    <MudPaper Class="pa-4" Elevation="3">
-        <MudText Typo="Typo.h3" GutterBottom="true">Ring App</MudText>
-        <MudText Typo="Typo.body1" Class="mb-4">Willkommen in der Ring App!</MudText>
+<PageTitle>Klingel Angelastr. 11</PageTitle>
+
+<style>
+    .background-container {
+        background-image: url('/images/zuhause.png');
+        background-size: auto;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+
+    .transparent-paper {
+        background-color: rgba(255, 255, 255, 0.3) !important;
+        backdrop-filter: sepia(30%);
+        border-radius: 3px;
+    }
+
+    /* MudBlazor Paper Override */
+    .mud-paper.transparent-paper {
+        background-color: rgba(255, 255, 255, 0.3) !important;
+    }
+
+    .comic-title {
+        font-family: 'Comic Sans MS', 'Fredoka One', 'Caveat', cursive;
+        font-size: 3.5rem !important;
+        font-weight: bold;
+        -webkit-text-stroke: 2px black;
+        text-stroke: 2px black;
+        color: white;
+        text-shadow: 
+            -2px -2px 0 black,
+            2px -2px 0 black,
+            -2px 2px 0 black,
+            2px 2px 0 black,
+            -2px 0 0 black,
+            2px 0 0 black,
+            0 -2px 0 black,
+            0 2px 0 black;
+        letter-spacing: 2px;
+    }
+</style>
+
+<div class="background-container">
+    <MudContainer MaxWidth="MaxWidth.Medium">
         
-        <MudButton Variant="Variant.Filled" Color="Color.Primary">Klick mich</MudButton>
-    </MudPaper>
+        <MudPaper Class="pa-8 transparent-paper" Elevation="8">
+            <div class="d-flex align-center justify-center mb-4">
+                <div class="text-center">
+                    <MudText Typo="Typo.h3"  Class="comic-title" GutterBottom="true">Klingel Angelastr. 11</MudText>
+                </div>
+            </div>
 
-    <MudCard Class="mt-4" Elevation="3">
-        <MudCardHeader>
-            <CardHeaderContent>
-                <MudText Typo="Typo.h6">Meine Card</MudText>
-            </CardHeaderContent>
-        </MudCardHeader>
-        <MudCardContent>
-            <MudText>Das ist eine MudBlazor Card!</MudText>
-            <MudText Class="mt-2" Typo="Typo.body2" Color="Color.Secondary">
-                Die Farben ändern sich automatisch mit dem Theme!
-            </MudText>
-        </MudCardContent>
-    </MudCard>
+            <MudDivider Class="my-4" />
+            
+            <div class="d-flex flex-row align-center justify-center gap-4 mt-6">
+      
+                <MudButton Variant="Variant.Filled" 
+                           Size="Size.Medium"
+                           Color="@(door_bell_disabled ? Color.Success : Color.Error)" 
+                           OnClick="@ToggleDoorBell" 
+                           Disabled="@is_door_bellDisabled"
+                           StartIcon="@(door_bell_disabled ? Icons.Material.Filled.VolumeUp : Icons.Material.Filled.VolumeOff)"
+                           Class="px-8">
+                    @(door_bell_disabled ? "Gong einschalten" : "Gong ausschalten")
+                </MudButton>
 
-    <MudPaper Class="pa-4 mt-4" Elevation="2">
-        <MudTextField @bind-Value="text" Label="Name" Variant="Variant.Outlined" />
-        <MudText Class="mt-2" Typo="Typo.h6">Hallo, @text!</MudText>
-    </MudPaper>
-</MudContainer>
+                @if (is_door_bellDisabled)
+                {
+                    <MudProgressCircular Color="Color.Primary" Indeterminate="true" Class="mt-4" />
+                }
+
+                <MudButton Variant="Variant.Filled" 
+                        Size="Size.Medium"
+                        Color="Color.Primary" 
+                        StartIcon="@(Test_gong_playing ? Icons.Material.Outlined.NotificationsActive : null)"
+                        OnClick="@TestGong"
+                        Class="px-8">
+                    Test-Gong
+                </MudButton>
+
+            </div>
+        </MudPaper>
+
+    </MudContainer>
+</div>
 
 @code {
-    private string text = "";
+    private bool door_bell_disabled = false;
+    private bool is_door_bellDisabled = false;
+    private bool Test_gong_playing = false;
+
+    private async Task ToggleDoorBell()
+    {
+        is_door_bellDisabled = true;
+        door_bell_disabled = !door_bell_disabled;
+        StateHasChanged();
+
+        await Task.Delay(2000);
+
+        is_door_bellDisabled = false;
+        StateHasChanged();
+    }
+    private async Task TestGong()
+    {
+        Test_gong_playing = true;
+        StateHasChanged();
+
+        await Task.Delay(500);
+        
+        Test_gong_playing = false;
+        StateHasChanged();
+    }
 }

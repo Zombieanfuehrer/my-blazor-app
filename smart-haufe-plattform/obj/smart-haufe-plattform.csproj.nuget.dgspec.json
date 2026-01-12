@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\smart-haufe-plattform.csproj": {}
+    "c:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\smart-haufe-plattform.csproj": {}
   },
   "projects": {
-    "C:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\smart-haufe-plattform.csproj": {
+    "c:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\smart-haufe-plattform.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\smart-haufe-plattform.csproj",
+        "projectUniqueName": "c:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\smart-haufe-plattform.csproj",
         "projectName": "smart-haufe-plattform",
-        "projectPath": "C:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\smart-haufe-plattform.csproj",
+        "projectPath": "c:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\smart-haufe-plattform.csproj",
         "packagesPath": "C:\\Users\\David\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\obj\\",
+        "outputPath": "c:\\Users\\David\\dev\\sandbox\\my-blazor-app\\smart-haufe-plattform\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\David\\AppData\\Roaming\\NuGet\\NuGet.Config"
